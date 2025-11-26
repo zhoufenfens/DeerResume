@@ -1,0 +1,141 @@
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar -->
+    <div class="col-sm-3 col-md-2 sidebar">
+      <div class="profile">
+        <div class="avatar">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwhVtU26L3ahFmwRFBU_4u_TR4gQwIyErcNhShd1Mptmwi7bW98UaZoAqQyDuREpSXksP44_lyCACqAivsUecIXRIDGMuw9EXLkEAvbkgW7kp9Isg5bEWbOkWUhwFDhodzYuYJV0CrLMkfckHlMVW_uMOoqSl0zIY9bTwjCU7jPXyNqL0No2_JWKd8Ilj8xedomNQTlwCuh-yFAsgcpMAoVrt2RdJYUbHkHFqe6aDRj3_YtkEZZeMXc-W1kwJudb_oOhsVb-FUiuk" alt="Admin user avatar" class="img-circle" width="50" height="50">
+        </div>
+        <div class="profile-info">
+          <h4>Admin</h4>
+          <p>管理员</p>
+        </div>
+      </div>
+      <ul class="nav nav-pills nav-stacked">
+        <li><a href="#"><span class="glyphicon glyphicon-home"></span> 首页</a></li>
+        <li class="active"><a href="#"><span class="glyphicon glyphicon-th-list"></span> 库存管理</a></li>
+        <li><a href="#"><span class="glyphicon glyphicon-time"></span> 领用记录</a></li>
+        <li><a href="#"><span class="glyphicon glyphicon-stats"></span> 统计报表</a></li>
+      </ul>
+      <ul class="nav nav-pills nav-stacked nav-sidebar-bottom">
+        <li><a href="#"><span class="glyphicon glyphicon-cog"></span> 设置</a></li>
+        <li><a href="#"><span class="glyphicon glyphicon-log-out"></span> 退出登录</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-sm-9 col-sm-offset-3 col-md-10 col-md-offset-2 main">
+      <h1 class="page-header">办公用品库存管理</h1>
+
+      <!-- Toolbar and Search -->
+      <div class="row">
+        <div class="col-md-6">
+          <div class="input-group">
+            <span class="input-group-addon"><span class="glyphicon glyphicon-search"></span></span>
+            <input type="text" class="form-control" placeholder="搜索物品名称或编号...">
+          </div>
+        </div>
+        <div class="col-md-6 text-right">
+          <button type="button" class="btn btn-default"><span class="glyphicon glyphicon-open-file"></span> 新增出库</button>
+          <button type="button" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span> 添加入库</button>
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div class="table-responsive">
+        <table class="table table-striped">
+          <thead>
+            <tr>
+              <th>物品编号</th>
+              <th>物品名称</th>
+              <th>规格型号</th>
+              <th>当前库存</th>
+              <th>单位</th>
+              <th>分类</th>
+              <th class="text-right">操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>WY-001</td>
+              <td>A4 打印纸</td>
+              <td>70g</td>
+              <td>500</td>
+              <td>包</td>
+              <td><span class="label label-primary">纸制品</span></td>
+              <td class="text-right">
+                <a href="#">编辑</a> /
+                <a href="#" class="text-danger">删除</a>
+              </td>
+            </tr>
+            <tr>
+              <td>WY-002</td>
+              <td>黑色中性笔</td>
+              <td>0.5mm</td>
+              <td>120</td>
+              <td>支</td>
+              <td><span class="label label-success">书写工具</span></td>
+              <td class="text-right">
+                <a href="#">编辑</a> /
+                <a href="#" class="text-danger">删除</a>
+              </td>
+            </tr>
+            <tr>
+              <td>WY-003</td>
+              <td>长尾夹</td>
+              <td>中号</td>
+              <td>85</td>
+              <td>盒</td>
+              <td><span class="label label-warning">文件夹</span></td>
+              <td class="text-right">
+                <a href="#">编辑</a> /
+                <a href="#" class="text-danger">删除</a>
+              </td>
+            </tr>
+            <tr>
+              <td>WY-004</td>
+              <td>N次贴</td>
+              <td>76*76mm</td>
+              <td>45</td>
+              <td>本</td>
+              <td><span class="label label-info">桌面用品</span></td>
+              <td class="text-right">
+                <a href="#">编辑</a> /
+                <a href="#" class="text-danger">删除</a>
+              </td>
+            </tr>
+            <tr>
+              <td>WY-005</td>
+              <td>档案盒</td>
+              <td>5cm厚</td>
+              <td>60</td>
+              <td>个</td>
+              <td><span class="label label-warning">文件夹</span></td>
+              <td class="text-right">
+                <a href="#">编辑</a> /
+                <a href="#" class="text-danger">删除</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pagination -->
+      <nav class="text-center">
+        <ul class="pagination">
+          <li><a href="#">&laquo;</a></li>
+          <li class="active"><a href="#">1</a></li>
+          <li><a href="#">2</a></li>
+          <li><a href="#">3</a></li>
+          <li><a href="#">4</a></li>
+          <li><a href="#">5</a></li>
+          <li><a href="#">&raquo;</a></li>
+        </ul>
+      </nav>
+      <div class="text-center">
+        <p>显示 1 到 5 条，共 20 条</p>
+      </div>
+
+    </div>
+  </div>
+</div>

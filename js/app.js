@@ -11,6 +11,10 @@ deerResume.config(['$routeProvider',
         templateUrl: 'admin.html',
         controller: 'adminCtrl'
       }).
+      when('/inventory', {
+        templateUrl: 'inventory.html',
+        controller: 'inventoryCtrl'
+      }).
       when('/resume', {
         templateUrl: 'resume.html',
         controller: 'resumeCtrl'
@@ -100,6 +104,10 @@ deerResume.controller('adminCtrl', function ($scope,$http,storage,ngNotify) {
   
   // 右上角留入口
 
+
+});
+
+deerResume.controller('inventoryCtrl', function ($scope) {
 
 });
 
